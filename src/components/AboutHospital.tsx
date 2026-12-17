@@ -78,7 +78,7 @@ export const AboutHospital: React.FC = () => {
               <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 pb-3">
                 <div className="flex items-center gap-3">
                   <img
-                    src="/images/director-kunal.jpg"
+                    src="/images/director-kunal.jpg?v=2"
                     alt={`Hospital Director ${HOSPITAL_CONFIG.director}`}
                     className="h-12 w-12 rounded-xl object-cover object-top border border-slate-200"
                   />

@@ -84,7 +84,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onBookClick }) => {
                 className="flex items-center gap-3 rounded-xl border border-slate-200/80 bg-white/90 p-3.5 shadow-sm hover:border-blue-300 transition-colors"
               >
                 <img
-                  src="/images/director-kunal.jpg"
+                  src="/images/director-kunal.jpg?v=2"
                   alt={`Director ${HOSPITAL_CONFIG.director}`}
                   className="h-10 w-10 shrink-0 rounded-lg object-cover object-top border border-blue-100"
                 />
@@ -130,7 +130,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onBookClick }) => {
             <div className="relative w-full max-w-lg">
               <div className="relative overflow-hidden rounded-3xl border-4 border-white bg-white shadow-soft">
                 <img
-                  src="/images/director-kunal.jpg"
+                  src="/images/director-kunal.jpg?v=2"
                   alt={`Director ${HOSPITAL_CONFIG.director} - ${HOSPITAL_CONFIG.name}, Jiwdhara`}
                   className="aspect-[1280/1229] w-full object-cover object-top"
                 />

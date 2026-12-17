@@ -68,7 +68,7 @@ export const HospitalDataProvider: React.FC<{ children: React.ReactNode }> = ({ 
       if (doc.id === 'dr-sunny-kumar') {
         return {
           ...doc,
-          photoUrl: '/images/dr-sunny.jpg',
+          photoUrl: '/images/dr-sunny.jpg?v=2',
           isPlaceholderPhoto: false,
           availabilityNote: 'Contact hospital desk to confirm consultation schedule',
         };
@@ -76,7 +76,7 @@ export const HospitalDataProvider: React.FC<{ children: React.ReactNode }> = ({ 
       if (doc.id === 'dr-rashmi-kotoky') {
         return {
           ...doc,
-          photoUrl: '/images/dr-rashmi.jpg',
+          photoUrl: '/images/dr-rashmi.jpg?v=2',
           isPlaceholderPhoto: false,
         };
       }
