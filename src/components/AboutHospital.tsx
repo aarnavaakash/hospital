@@ -60,7 +60,7 @@ export const AboutHospital: React.FC = () => {
               Welcome to {HOSPITAL_CONFIG.name}
             </h2>
             <p className="text-base font-semibold text-hospital-teal font-devanagari">
-              {HOSPITAL_CONFIG.hindiName}, जीवधारा में आपका स्वागत है
+              {HOSPITAL_CONFIG.hindiName} में आपका स्वागत है
             </p>
 
             <p className="text-slate-600 leading-relaxed">
