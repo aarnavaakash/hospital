@@ -92,6 +92,9 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onBookClick }) => {
                   <div className="text-xs font-medium text-slate-500">
                     Director: {HOSPITAL_CONFIG.director}
                   </div>
+                  <div className="text-[11px] font-semibold text-hospital-teal">
+                    {HOSPITAL_CONFIG.directorRole}
+                  </div>
                   <div className="text-sm font-bold text-hospital-navy">
                     {HOSPITAL_CONFIG.contacts.hospitalPhone1}
                   </div>

@@ -19,8 +19,9 @@ export const Footer: React.FC = () => {
             <p className="text-sm text-blue-200 leading-relaxed">
               {HOSPITAL_CONFIG.supportingText}
             </p>
-            <div className="text-xs text-teal-300 font-semibold">
-              Hospital Director: {HOSPITAL_CONFIG.director}
+            <div className="text-xs text-teal-300 font-semibold space-y-0.5">
+              <div>Hospital Director: {HOSPITAL_CONFIG.director}</div>
+              <div className="text-blue-200 font-medium">{HOSPITAL_CONFIG.directorRole}</div>
             </div>
           </div>
 

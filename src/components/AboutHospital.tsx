@@ -89,6 +89,9 @@ export const AboutHospital: React.FC = () => {
                     <div className="text-base font-bold text-hospital-navy">
                       {HOSPITAL_CONFIG.director}
                     </div>
+                    <div className="text-xs font-semibold text-hospital-teal">
+                      {HOSPITAL_CONFIG.directorRole}
+                    </div>
                   </div>
                 </div>
                 <span className="rounded-lg bg-white px-3 py-1 text-xs font-semibold text-hospital-blue border border-blue-100">

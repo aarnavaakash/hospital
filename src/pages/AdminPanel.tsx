@@ -578,6 +578,9 @@ export const AdminPanel: React.FC = () => {
                   <div className="text-xs space-y-2 text-slate-600">
                     <div>
                       <strong>Director:</strong> {HOSPITAL_CONFIG.director}
+                      <div className="text-[11px] font-semibold text-hospital-teal">
+                        {HOSPITAL_CONFIG.directorRole}
+                      </div>
                     </div>
                     <div>
                       <strong>Address:</strong> {HOSPITAL_CONFIG.address.full}

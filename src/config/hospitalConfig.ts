@@ -13,6 +13,7 @@ export const HOSPITAL_CONFIG = {
   supportingText:
     'Quality healthcare, experienced doctors, and compassionate patient care at K.K. Hospital, Jiwdhara.',
   director: 'Kunal Kumar Patel',
+  directorRole: 'JDU Leader',
   address: {
     line1: 'At Jiwdhara, Near State Bank of India, NH-28',
     line2: 'Jiwdhara, Bihar, India',

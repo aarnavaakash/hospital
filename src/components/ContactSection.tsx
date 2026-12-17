@@ -88,7 +88,11 @@ export const ContactSection: React.FC = () => {
                   {HOSPITAL_CONFIG.fullTitle}
                 </h3>
                 <p className="mt-1 text-sm text-slate-500">
-                  Hospital Director: <strong className="text-slate-700">{HOSPITAL_CONFIG.director}</strong>
+                  Hospital Director:{' '}
+                  <strong className="text-slate-700">{HOSPITAL_CONFIG.director}</strong>
+                </p>
+                <p className="text-xs font-semibold text-hospital-teal">
+                  {HOSPITAL_CONFIG.directorRole}
                 </p>
               </div>
 
@@ -158,6 +162,9 @@ export const ContactSection: React.FC = () => {
                     <div className="text-xs text-slate-500 font-medium">Hospital Director</div>
                     <div className="text-base font-extrabold text-hospital-navy">
                       {HOSPITAL_CONFIG.director}
+                    </div>
+                    <div className="text-xs font-semibold text-hospital-teal">
+                      {HOSPITAL_CONFIG.directorRole}
                     </div>
                   </div>
                 </div>

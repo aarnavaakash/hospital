@@ -268,7 +268,7 @@ export const HospitalDataProvider: React.FC<{ children: React.ReactNode }> = ({ 
         name:
           normalizedEmail === 'dharmendra@kkhospital.in'
             ? 'Dharmendra Kumar (Inquiry Desk)'
-            : 'Kunal Kumar Patel (Director)',
+            : 'Kunal Kumar Patel (Director • JDU Leader)',
         identifier: normalizedEmail,
       });
       return { ok: true };
