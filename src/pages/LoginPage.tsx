@@ -141,7 +141,11 @@ export const LoginPage: React.FC = () => {
                   <div className="relative">
                     <User className="pointer-events-none absolute left-3.5 top-3.5 h-4 w-4 text-slate-400" />
                     <input
+                      id="login-patient-name"
+                      name="patientName"
                       type="text"
+                      autoComplete="name"
+                      aria-label="Patient Full Name"
                       value={patientName}
                       onChange={(e) => setPatientName(e.target.value)}
                       placeholder="Patient Full Name"
@@ -152,7 +156,11 @@ export const LoginPage: React.FC = () => {
                   <div className="relative">
                     <Phone className="pointer-events-none absolute left-3.5 top-3.5 h-4 w-4 text-slate-400" />
                     <input
+                      id="login-patient-mobile"
+                      name="patientMobile"
                       type="tel"
+                      autoComplete="tel"
+                      aria-label="10-digit Mobile Number"
                       value={patientMobile}
                       onChange={(e) => setPatientMobile(e.target.value)}
                       placeholder="10-digit Mobile Number"
@@ -171,7 +179,11 @@ export const LoginPage: React.FC = () => {
                   <div className="relative">
                     <Mail className="pointer-events-none absolute left-3.5 top-3.5 h-4 w-4 text-slate-400" />
                     <input
+                      id="login-admin-email"
+                      name="email"
                       type="email"
+                      autoComplete="username"
+                      aria-label="Admin Email address"
                       value={adminEmail}
                       onChange={(e) => setAdminEmail(e.target.value)}
                       placeholder="Email address"
@@ -182,7 +194,11 @@ export const LoginPage: React.FC = () => {
                   <div className="relative">
                     <Lock className="pointer-events-none absolute left-3.5 top-3.5 h-4 w-4 text-slate-400" />
                     <input
+                      id="login-admin-password"
+                      name="password"
                       type={showPassword ? 'text' : 'password'}
+                      autoComplete="current-password"
+                      aria-label="Admin Password"
                       value={adminPassword}
                       onChange={(e) => setAdminPassword(e.target.value)}
                       placeholder="Password"

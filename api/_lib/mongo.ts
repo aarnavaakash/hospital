@@ -19,7 +19,10 @@ export async function getMongoDb(): Promise<Db> {
       maxPoolSize: 10,
       serverSelectionTimeoutMS: 5000,
     });
-    globalForMongo._kkMongoClientPromise = client.connect();
+    globalForMongo._kkMongoClientPromise = client.connect().catch((err) => {
+      globalForMongo._kkMongoClientPromise = undefined;
+      throw err;
+    });
   }
 
   const client = await globalForMongo._kkMongoClientPromise;

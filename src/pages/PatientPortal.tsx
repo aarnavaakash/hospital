@@ -216,10 +216,12 @@ export const PatientPortal: React.FC = () => {
 
               <form onSubmit={handleQuickInquiry} className="space-y-3.5">
                 <div>
-                  <label className="mb-1 block text-xs font-bold text-slate-600">
+                  <label htmlFor="portal-doctor" className="mb-1 block text-xs font-bold text-slate-600">
                     Select Doctor
                   </label>
                   <select
+                    id="portal-doctor"
+                    name="doctorId"
                     value={doctorId}
                     onChange={(e) => setDoctorId(e.target.value)}
                     className="w-full rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm focus:border-hospital-blue focus:outline-none"
@@ -233,10 +235,12 @@ export const PatientPortal: React.FC = () => {
                 </div>
 
                 <div>
-                  <label className="mb-1 block text-xs font-bold text-slate-600">
+                  <label htmlFor="portal-date" className="mb-1 block text-xs font-bold text-slate-600">
                     Preferred Date
                   </label>
                   <input
+                    id="portal-date"
+                    name="preferredDate"
                     type="date"
                     required
                     min={todayIso}
@@ -247,10 +251,12 @@ export const PatientPortal: React.FC = () => {
                 </div>
 
                 <div>
-                  <label className="mb-1 block text-xs font-bold text-slate-600">
+                  <label htmlFor="portal-concern" className="mb-1 block text-xs font-bold text-slate-600">
                     Health Concern
                   </label>
                   <textarea
+                    id="portal-concern"
+                    name="healthConcern"
                     rows={3}
                     required
                     value={healthConcern}
