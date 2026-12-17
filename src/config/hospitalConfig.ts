@@ -17,11 +17,11 @@ export const HOSPITAL_CONFIG = {
     line1: 'At Jiwdhara, Near State Bank of India, NH-28',
     line2: 'Jiwdhara, Bihar, India',
     full: 'At Jiwdhara, Near State Bank of India, NH-28, Jiwdhara, Bihar, India.',
-    mapsQuery: 'State Bank of India Jiwdhara NH-28 Bihar India',
-    mapsUrl:
-      'https://www.google.com/maps/search/?api=1&query=Jiwdhara+Near+State+Bank+of+India+NH-28+Bihar+India',
-    mapsEmbedUrl:
-      'https://maps.google.com/maps?q=Jiwdhara,Bihar,India&t=&z=14&ie=UTF8&iwloc=&output=embed',
+    coordinatesDms: '26°34\'54.0"N 84°54\'34.1"E',
+    coordinatesDecimal: '26.581667,84.909472',
+    mapsQuery: '26.581667,84.909472',
+    mapsUrl: 'https://www.google.com/maps/search/?api=1&query=26.581667,84.909472',
+    mapsEmbedUrl: 'https://maps.google.com/maps?q=26.581667,84.909472&hl=en&z=16&output=embed',
   },
   contacts: {
     primaryPhones: ['8969953401', '9097908139'],

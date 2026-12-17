@@ -104,6 +104,9 @@ export const ContactSection: React.FC = () => {
                   <p className="mt-0.5 text-sm font-semibold text-hospital-navy leading-relaxed">
                     {HOSPITAL_CONFIG.address.full}
                   </p>
+                  <p className="mt-1 text-xs text-slate-500 font-medium">
+                    GPS: {HOSPITAL_CONFIG.address.coordinatesDms}
+                  </p>
                   <a
                     href={HOSPITAL_CONFIG.address.mapsUrl}
                     target="_blank"
