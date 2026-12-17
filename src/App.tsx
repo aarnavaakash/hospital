@@ -12,10 +12,29 @@ import { LoginPage } from './pages/LoginPage';
 import { PatientPortal } from './pages/PatientPortal';
 import { AdminPanel } from './pages/AdminPanel';
 
-function ScrollToTop() {
+const ROUTE_TITLES: Record<string, string> = {
+  '/': 'K.K. Hospital, Jiwdhara | के. के. हॉस्पिटल — Healthcare & Maternity Care',
+  '/about': 'About Us | K.K. Hospital, Jiwdhara',
+  '/doctors': 'Our Doctors — Dr. Sunny Kumar & Dr. Rashmi Kotoky | K.K. Hospital, Jiwdhara',
+  '/services': 'Medical Services | K.K. Hospital, Jiwdhara',
+  '/facilities': 'Hospital Facilities | K.K. Hospital, Jiwdhara',
+  '/appointment': 'Book Appointment Inquiry | K.K. Hospital, Jiwdhara',
+  '/contact': 'Contact & Location | K.K. Hospital, Jiwdhara',
+  '/login': 'Login | K.K. Hospital, Jiwdhara',
+  '/patient': 'Patient Portal | K.K. Hospital, Jiwdhara',
+  '/admin': 'Admin Panel | K.K. Hospital, Jiwdhara',
+};
+
+function RouteMetaAndScroll() {
   const { pathname } = useLocation();
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior });
+    document.title =
+      ROUTE_TITLES[pathname] || 'K.K. Hospital, Jiwdhara | के. के. हॉस्पिटल';
+    const canonical = document.querySelector('link[rel="canonical"]');
+    if (canonical) {
+      canonical.setAttribute('href', `https://kkhospitaljiwdhara.vercel.app${pathname}`);
+    }
   }, [pathname]);
   return null;
 }
@@ -24,7 +43,7 @@ export function App() {
   return (
     <HospitalDataProvider>
       <BrowserRouter>
-        <ScrollToTop />
+        <RouteMetaAndScroll />
         <Routes>
           <Route path="/" element={<HomePage />} />
           <Route path="/about" element={<AboutPage />} />
