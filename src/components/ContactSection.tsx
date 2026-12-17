@@ -26,7 +26,7 @@ export const ContactSection: React.FC = () => {
   const [error, setError] = useState('');
   const [submitted, setSubmitted] = useState(false);
 
-  const handleContactSubmit = (e: React.FormEvent) => {
+  const handleContactSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setError('');
     const digits = mobileNumber.replace(/\D/g, '');
@@ -43,7 +43,7 @@ export const ContactSection: React.FC = () => {
       return;
     }
 
-    addContactInquiry({
+    await addContactInquiry({
       name: name.trim(),
       mobileNumber: digits,
       subject: subject.trim() || 'General Hospital Inquiry',

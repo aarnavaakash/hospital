@@ -37,12 +37,12 @@ export const PatientPortal: React.FC = () => {
 
   const todayIso = new Date().toISOString().split('T')[0];
 
-  const handleQuickInquiry = (e: React.FormEvent) => {
+  const handleQuickInquiry = async (e: React.FormEvent) => {
     e.preventDefault();
     const selectedDoc = doctors.find((d) => d.id === doctorId) || doctors[0];
     if (!selectedDoc || !preferredDate || healthConcern.trim().length < 3) return;
 
-    const created = addAppointmentInquiry({
+    const created = await addAppointmentInquiry({
       patientName: authUser.name,
       mobileNumber: authUser.identifier,
       doctorId: selectedDoc.id,

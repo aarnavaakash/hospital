@@ -29,19 +29,19 @@ export const LoginPage: React.FC = () => {
   const { loginAdmin, loginPatient } = useHospitalData();
   const navigate = useNavigate();
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setError('');
 
     if (mode === 'admin') {
-      const res = loginAdmin(adminEmail, adminPassword);
+      const res = await loginAdmin(adminEmail, adminPassword);
       if (!res.ok) {
         setError(res.error || 'Login failed.');
         return;
       }
       navigate('/admin');
     } else {
-      const res = loginPatient(patientName, patientMobile);
+      const res = await loginPatient(patientName, patientMobile);
       if (!res.ok) {
         setError(res.error || 'Login failed.');
         return;

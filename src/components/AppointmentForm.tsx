@@ -46,7 +46,7 @@ export const AppointmentForm: React.FC<AppointmentFormProps> = ({ preselectedDoc
 
   const todayIso = new Date().toISOString().split('T')[0];
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setError('');
 
@@ -77,8 +77,8 @@ export const AppointmentForm: React.FC<AppointmentFormProps> = ({ preselectedDoc
 
     setIsSubmitting(true);
 
-    setTimeout(() => {
-      const saved = addAppointmentInquiry({
+    try {
+      const saved = await addAppointmentInquiry({
         patientName: cleanName,
         mobileNumber: cleanPhone,
         doctorId: selectedDoc.id,
@@ -112,8 +112,9 @@ export const AppointmentForm: React.FC<AppointmentFormProps> = ({ preselectedDoc
       setPatientName('');
       setMobileNumber('');
       setHealthConcern('');
+    } finally {
       setIsSubmitting(false);
-    }, 250);
+    }
   };
 
   return (

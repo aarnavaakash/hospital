@@ -7,6 +7,7 @@ import {
   CalendarCheck,
   CheckCircle2,
   CreditCard,
+  Database,
   Filter,
   Home,
   LayoutDashboard,
@@ -53,6 +54,7 @@ export const AdminPanel: React.FC = () => {
     emergencyLogs,
     deskAccounts,
     facilityNotes,
+    storageMode,
     updateAppointmentStatus,
     toggleContactResolved,
     addDoctor,
@@ -352,6 +354,22 @@ export const AdminPanel: React.FC = () => {
             </div>
 
             <div className="flex items-center gap-3">
+              <span
+                className={`hidden md:inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-[11px] font-bold ${
+                  storageMode === 'mongodb'
+                    ? 'border-emerald-200 bg-emerald-50 text-emerald-700'
+                    : 'border-amber-200 bg-amber-50 text-amber-700'
+                }`}
+                title={
+                  storageMode === 'mongodb'
+                    ? 'Data is persisted permanently in MongoDB'
+                    : 'Set MONGODB_URI in Vercel Environment Variables to enable cloud persistence'
+                }
+              >
+                <Database className="h-3.5 w-3.5" />
+                {storageMode === 'mongodb' ? 'MongoDB Connected' : 'Local Mode'}
+              </span>
+
               <button
                 type="button"
                 onClick={() => setShowAddPatientModal(true)}
